@@ -1,0 +1,5 @@
+{
+  "name": "SmartExpense",
+  "description": "A comprehensive personal finance manager featuring manual expense tracking, category-wise budgeting, visual insights with charts, and AI-powered financial advice.",
+  "requestFramePermissions": []
+}
